@@ -22,6 +22,7 @@ export default function Layout() {
           options={{
             headerTitle: "Notes Manager",
           }}
+          
         />
         <Stack.Screen name={"(stacks)/permissions"} />
         <Stack.Screen

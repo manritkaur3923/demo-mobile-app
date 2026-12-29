@@ -85,6 +85,13 @@ const Layout = () => {
             fontSize: 12,
             fontWeight: "600",
           },
+
+          sceneStyle: {
+            backgroundColor: theme.background,
+            flex: 1,
+            padding: 20,
+            gap: 16,
+          },
         }}
       >
         <Tabs.Screen
